@@ -1,0 +1,24 @@
+[
+  {
+    "title": "公司荣获行业大奖",
+    "summary": "在昨日举行的行业年会上，我司凭借卓越的技术创新荣获年度大奖...",
+    "content": "详细内容：在昨日举行的行业年会上，我司凭借卓越的技术创新荣获年度大奖。这一奖项是对我们过去一年努力的肯定...",
+    "image_url": "https://img.example.com/news1.jpg",
+    "author": "行政部",
+    "publish_date": 1711250000000,
+    "is_recommend": true,
+    "sort": 1,
+    "status": true
+  },
+  {
+    "title": "新办公楼启用仪式",
+    "summary": "随着业务规模的扩大，我司新办公大楼于今日正式投入使用...",
+    "content": "详细内容：随着业务规模的扩大，我司新办公大楼于今日正式投入使用。新大楼配备了最先进的研发实验室...",
+    "image_url": "https://img.example.com/news2.jpg",
+    "author": "行政部",
+    "publish_date": 1711160000000,
+    "is_recommend": false,
+    "sort": 2,
+    "status": true
+  }
+]

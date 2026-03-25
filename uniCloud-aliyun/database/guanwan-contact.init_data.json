@@ -1,0 +1,12 @@
+[
+  {
+    "company_name": "某某科技有限公司",
+    "address": "上海市浦东新区张江高科技园区 100 号",
+    "phone": "021-12345678",
+    "email": "contact@example.com",
+    "lat": 31.230416,
+    "lng": 121.473701,
+    "qrcode_url": "https://img.example.com/qrcode.png",
+    "updated_at": 1711340000000
+  }
+]

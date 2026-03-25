@@ -1,0 +1,26 @@
+[
+  {
+    "IndexName": "sort",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "sort",
+          "Direction": "1"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  },
+  {
+    "IndexName": "publish_date",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        {
+          "Name": "publish_date",
+          "Direction": "-1"
+        }
+      ],
+      "MgoIsUnique": false
+    }
+  }
+]

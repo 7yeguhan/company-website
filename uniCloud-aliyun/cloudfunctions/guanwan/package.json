@@ -1,0 +1,7 @@
+{
+  "name": "guanwan",
+  "version": "1.0.0",
+  "description": "公司官网云对象",
+  "main": "index.obj.js",
+  "dependencies": {}
+}

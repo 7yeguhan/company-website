@@ -1,0 +1,47 @@
+{
+  "bsonType": "object",
+  "required": ["company_name", "phone"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "company_name": {
+      "bsonType": "string",
+      "description": "公司名称"
+    },
+    "address": {
+      "bsonType": "string",
+      "description": "地址"
+    },
+    "phone": {
+      "bsonType": "string",
+      "description": "联系电话"
+    },
+    "email": {
+      "bsonType": "string",
+      "description": "邮箱"
+    },
+    "lat": {
+      "bsonType": "double",
+      "description": "纬度"
+    },
+    "lng": {
+      "bsonType": "double",
+      "description": "经度"
+    },
+    "qrcode_url": {
+      "bsonType": "string",
+      "description": "公众号或微信二维码"
+    },
+    "updated_at": {
+      "bsonType": "timestamp",
+      "description": "更新时间"
+    }
+  }
+}

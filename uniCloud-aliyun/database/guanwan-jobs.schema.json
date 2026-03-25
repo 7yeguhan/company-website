@@ -1,0 +1,51 @@
+{
+  "bsonType": "object",
+  "required": ["title", "description"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "title": {
+      "bsonType": "string",
+      "description": "岗位名称"
+    },
+    "department": {
+      "bsonType": "string",
+      "description": "部门"
+    },
+    "location": {
+      "bsonType": "string",
+      "description": "工作地点"
+    },
+    "salary": {
+      "bsonType": "string",
+      "description": "薪资待遇"
+    },
+    "description": {
+      "bsonType": "string",
+      "description": "岗位职责"
+    },
+    "requirements": {
+      "bsonType": "string",
+      "description": "任职要求"
+    },
+    "publish_date": {
+      "bsonType": "timestamp",
+      "description": "发布日期"
+    },
+    "sort": {
+      "bsonType": "int",
+      "description": "排序"
+    },
+    "status": {
+      "bsonType": "bool",
+      "description": "状态：true显示，false隐藏"
+    }
+  }
+}

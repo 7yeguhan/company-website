@@ -1,0 +1,67 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "公司简介"
+			}
+		},
+		{
+			"path": "pages/news/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "新闻中心"
+			}
+		},
+		{
+			"path": "pages/news/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "新闻详情"
+			}
+		},
+		{
+			"path": "pages/products/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "产品中心"
+			}
+		},
+		{
+			"path": "pages/products/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "产品详情"
+			}
+		},
+		{
+			"path": "pages/jobs/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "招贤纳士"
+			}
+		},
+		{
+			"path": "pages/contact/contact",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "联系我们"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "公司官网",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

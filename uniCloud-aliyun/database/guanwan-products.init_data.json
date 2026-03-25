@@ -1,0 +1,22 @@
+[
+  {
+    "name": "智能家居系统 1.0",
+    "summary": "一站式智能家居控制中心",
+    "content": "产品详细说明：智能家居系统 1.0 集成了照明、温控、安防等功能。通过手机 APP，用户可以随时随地掌控家中一切...",
+    "image_url": "https://img.example.com/product1.jpg",
+    "category": "智能家居",
+    "is_recommend": true,
+    "sort": 1,
+    "status": true
+  },
+  {
+    "name": "企业管理云平台",
+    "summary": "助力中小企业数字化转型",
+    "content": "产品详细说明：企业管理云平台集成了 OA、ERP、CRM 等多项核心业务系统，提供全方位的云端管理方案...",
+    "image_url": "https://img.example.com/product2.jpg",
+    "category": "企业软件",
+    "is_recommend": true,
+    "sort": 2,
+    "status": true
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "image_url": "https://img.example.com/banner1.jpg",
+    "title": "公司全新产品发布",
+    "link": "/pages/products/index",
+    "sort": 1,
+    "status": true
+  },
+  {
+    "image_url": "https://img.example.com/banner2.jpg",
+    "title": "加入我们，共创未来",
+    "link": "/pages/jobs/index",
+    "sort": 2,
+    "status": true
+  }
+]
